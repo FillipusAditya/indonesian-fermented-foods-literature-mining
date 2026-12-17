@@ -1,0 +1,22 @@
+gene,KO ID,enzyme,EC number,KEGG link
+speA,K01585,arginine decarboxylase,4.1.1.19,https://www.kegg.jp/entry/K01585
+adc,K01583,arginine decarboxylase,4.1.1.19,https://www.kegg.jp/entry/K01583
+adc,K01584,arginine decarboxylase,4.1.1.19,https://www.kegg.jp/entry/K01584
+adc,K01585,arginine decarboxylase,4.1.1.19,https://www.kegg.jp/entry/K01585
+adc,K02626,arginine decarboxylase,4.1.1.19,https://www.kegg.jp/entry/K02626
+speB,K01480,agmatinase,3.5.3.11,https://www.kegg.jp/entry/K01480
+aguA,K10536,agmatine deiminase,3.5.3.12,https://www.kegg.jp/entry/K10536
+aguB,K12251,N-carbamoylputrescine amidase,3.5.1.53,https://www.kegg.jp/entry/K12251
+speC,K01581,ornithine decarboxylase,4.1.1.17,https://www.kegg.jp/entry/K01581
+speF,K01581,ornithine decarboxylase,4.1.1.17,https://www.kegg.jp/entry/K01581
+speD,K01611,S-adenosylmethionine decarboxylase,4.1.1.50,https://www.kegg.jp/entry/K01611
+speE,K00797,spermidine synthase,2.5.1.16,https://www.kegg.jp/entry/K00797
+aspC,K00813,aspartate aminotransferase,2.6.1.1,https://www.kegg.jp/entry/K00813
+casdh,K13746,carboxynorspermidine synthase,1.5.1.43,https://www.kegg.jp/entry/K13746
+casdc,K13747,carboxynorspermidine decarboxylase,4.1.1.96,https://www.kegg.jp/entry/K13747
+speG,K00657,diamine N-acetyltransferase,2.3.1.57,https://www.kegg.jp/entry/K00657
+gadA,K01580,glutamate decarboxylase,4.1.1.15,https://www.kegg.jp/entry/K01580
+gadB,K01580,glutamate decarboxylase,4.1.1.15,https://www.kegg.jp/entry/K01580
+putA,K13821,"RHH-type transcriptional regulator, proline utilization regulon repressor / proline dehydrogenase / delta 1-pyrroline-5-carboxylate dehydrogenase",1.5.5.2 1.2.1.88,https://www.kegg.jp/entry/K13821
+patA,K09251,putrescine aminotransferase,2.6.1.82,https://www.kegg.jp/entry/K09251
+aldh,K00137,aminobutyraldehyde dehydrogenase,1.2.1.19,https://www.kegg.jp/entry/K00137
